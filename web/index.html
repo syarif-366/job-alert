@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1f4e79">
+<title>Job Alert</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>Job Alert</h1>
+    <button id="install" class="ghost" hidden>Install aplikasi</button>
+  </div>
+  <p id="updated" class="muted">Memuat data...</p>
+  <div class="stats" id="stats"></div>
+</header>
+
+<nav class="filters">
+  <div class="chips" id="cat-chips" role="group" aria-label="Kategori">
+    <button data-cat="" class="on">Semua</button>
+    <button data-cat="tinggi">Tinggi</button>
+    <button data-cat="sedang">Sedang</button>
+    <button data-cat="rendah">Rendah</button>
+  </div>
+  <div class="row">
+    <select id="slot" aria-label="Alert">
+      <option value="">Semua alert</option>
+      <option value="pagi">Pagi (19.00-08.00)</option>
+      <option value="siang">Siang (08.00-13.00)</option>
+      <option value="malam">Malam (13.00-19.00)</option>
+    </select>
+    <select id="status" aria-label="Status">
+      <option value="aktif">Belum ditandai</option>
+      <option value="dilamar">Sudah dilamar</option>
+      <option value="sembunyi">Disembunyikan</option>
+      <option value="semua">Semua</option>
+    </select>
+    <input id="q" type="search" placeholder="Cari judul, sumber..." aria-label="Cari">
+  </div>
+</nav>
+
+<main id="list"></main>
+
+<template id="card">
+  <article class="card">
+    <div class="score"><span class="pct"></span><span class="cat"></span></div>
+    <div class="body">
+      <a class="title" target="_blank" rel="noopener"></a>
+      <p class="snippet"></p>
+      <p class="meta"></p>
+      <p class="matched"></p>
+      <div class="actions">
+        <button class="mark-apply ghost">Tandai dilamar</button>
+        <button class="mark-hide ghost">Sembunyikan</button>
+      </div>
+    </div>
+  </article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>

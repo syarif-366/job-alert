@@ -1,0 +1,54 @@
+name: Job Alert
+
+on:
+  schedule:
+    # Jadwal GitHub memakai UTC. 00:50, 05:50, 11:50 UTC = 07.50, 12.50, 18.50 WIB.
+    # Sengaja 10 menit lebih awal karena GitHub sering telat; sistem tetap memberi label slot 08/13/19.
+    - cron: "50 0,5,11 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: job-alert
+  cancel-in-progress: false
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Jalankan alert
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python alert.py
+
+      - name: Simpan hasil ke repo
+        run: |
+          git config user.name "job-alert-bot"
+          git config user.email "job-alert-bot@users.noreply.github.com"
+          git add data/state.json web/data/jobs.json
+          git diff --cached --quiet || git commit -m "Alert $(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M') WIB"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,10 @@
+{
+  "email": {
+    "enabled": true,
+    "imap_host": "imap.gmail.com",
+    "sender_domains": ["linkedin.com", "jobstreet.com", "jobstreet.co.id", "glints.com", "kalibrr.com", "kalibrr.id", "indeed.com"]
+  },
+  "telegram_channels": [],
+  "max_lookback_hours": 72,
+  "rendah_max_in_message": 10
+}

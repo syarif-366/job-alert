@@ -1,0 +1,60 @@
+{
+  "_catatan": "Ingatan sistem: disusun dari CV (work-history.json), tanpa nama, nomor HP, email, atau nama perusahaan tempat kerja. Boleh diedit. Bobot 1.0 = paling cocok.",
+  "experience_years": 2,
+  "education": "S1",
+  "titles": {
+    "1.0": [
+      "sales taking order", "taking order", "salesman", "sales man", "salesperson", "sales person",
+      "sales canvasser", "canvasser", "sales canvas", "sales fmcg", "sales motoris", "motoris",
+      "sales retail", "sales outlet", "sales distributor", "sales noo", "new outlet", "sales development",
+      "sales supervisor", "supervisor sales", "spv sales", "sales spv", "team leader sales", "sales team leader",
+      "sales coordinator", "koordinator sales", "sales executive", "sales representative", "sales lapangan",
+      "sales officer"
+    ],
+    "0.7": [
+      "sales admin", "admin sales", "sales analyst", "sales support", "account officer", "marketing executive",
+      "marketing officer", "sales consultant", "sales counter", "marketing leasing", "marketing kredit",
+      "area sales", "merchandiser", "sales marketing", "marketing sales", "sales and marketing", "sales & marketing"
+    ],
+    "0.45": [
+      "sales", "marketing", "key account", "modern trade", "customer service", "account executive",
+      "business development"
+    ]
+  },
+  "keywords": {
+    "fmcg": 1.5, "consumer goods": 1.0, "distributor": 1.0, "distribusi": 1.0, "outlet": 1.0, "toko": 0.8,
+    "retail": 0.6, "general trade": 1.0, "noo": 1.5, "new outlet": 1.5, "sfa": 1.5, "pda": 1.0,
+    "omzet": 0.8, "omset": 0.8, "target penjualan": 0.8, "target": 0.3, "dropsize": 1.5, "drop size": 1.5,
+    "effective call": 1.5, "canvas": 1.0, "kunjungan": 0.6, "rute": 0.6, "wilayah": 0.5, "territory": 1.0,
+    "merchant": 0.6, "crm": 0.6, "negosiasi": 0.5, "spreadsheet": 0.5, "excel": 0.4, "promo": 0.4,
+    "penjualan": 0.5, "otomotif": 0.6, "leasing": 0.6, "pembiayaan": 0.6, "sepeda motor": 0.6,
+    "kendaraan pribadi": 0.5, "sim c": 0.5
+  },
+  "level_too_high": [
+    "manager", "manajer", "head", "director", "direktur", "kepala cabang", "general manager",
+    "senior manager", "vice president", "vp", "asm", "rsm", "nsm"
+  ],
+  "negative_titles": [
+    "programmer", "developer", "software", "engineer", "engineering", "perawat", "nurse", "dokter", "doctor",
+    "apoteker", "pharmacist", "akuntan", "accountant", "accounting", "finance", "guru", "teacher", "tutor",
+    "teknisi", "technician", "mekanik", "mechanic", "driver", "sopir", "supir", "security", "satpam", "chef",
+    "cook", "koki", "barista", "designer", "desainer", "it support", "data scientist", "data engineer",
+    "human resource", "recruiter", "gudang", "warehouse", "operator", "welder", "quality control", "legal",
+    "lawyer", "cleaning", "office boy"
+  ],
+  "location": {
+    "primary": ["pekanbaru"],
+    "region": [
+      "riau", "kampar", "siak", "dumai", "pelalawan", "rokan hulu", "rokan hilir", "bengkalis", "indragiri",
+      "kuantan singingi", "meranti", "bangkinang", "duri", "perawang", "pangkalan kerinci", "rengat",
+      "tembilahan", "ujung batu", "bagan batu"
+    ],
+    "accept_remote": false,
+    "other_cities": [
+      "jakarta", "bogor", "depok", "tangerang", "bekasi", "bandung", "surabaya", "semarang", "yogyakarta",
+      "jogja", "medan", "palembang", "padang", "batam", "jambi", "makassar", "balikpapan", "samarinda",
+      "pontianak", "banjarmasin", "denpasar", "bali", "malang", "solo", "lampung", "bengkulu", "aceh",
+      "manado", "cirebon", "karawang", "sidoarjo", "kupang", "mataram", "jayapura", "tanjung pinang"
+    ]
+  }
+}
