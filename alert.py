@@ -395,6 +395,14 @@ def main():
         except Exception:
             pass
 
+    if os.environ.get("GITHUB_ACTIONS") and not args.dry_run:
+        # Di GitHub, secret yang kosong harus terlihat sebagai gagal, bukan dilewati diam-diam.
+        need = ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "GMAIL_USER", "GMAIL_APP_PASSWORD"]
+        missing = [k for k in need if not os.environ.get(k)]
+        if missing:
+            print(f"::error::Secret belum terisi atau namanya salah: {', '.join(missing)}")
+            sys.exit(1)
+
     cfg = load_json(ROOT / "config.json", {})
     scorer = Scorer(load_json(ROOT / "profile.json", None))
     state = load_json(STATE_FILE, {"last_run": None, "seen": {}})
