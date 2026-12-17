@@ -1,1 +1,10 @@
-{"updated": null, "jobs": []}
+{
+ "updated": "2026-12-17T16:21:37.418985+00:00",
+ "jobs": [],
+ "last_slot": {
+  "name": "malam",
+  "label": "13.00-19.00",
+  "date": "2026-12-17",
+  "count": 0
+ }
+}
