@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-22T18:21:16.236877+00:00",
- "jobs": [],
+ "updated": "2026-12-23T06:38:40.805253+00:00",
+ "jobs": [
+  {
+   "id": "linkedin:4504437011",
+   "title": "Account Sales – Medical Equipment",
+   "snippet": "PT Beyond Medical Indonesia · Jakarta, Indonesia (On-site) Easy Apply",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4504437011/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2026-12-23T06:38:40.805253+00:00",
+   "posted_at": "2026-12-23T04:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-23"
+  }
+ ],
  "last_slot": {
-  "name": "malam",
-  "label": "13.00-19.00",
-  "date": "2026-12-22",
-  "count": 0
+  "name": "siang",
+  "label": "08.00-13.00",
+  "date": "2026-12-23",
+  "count": 1
  }
 }
