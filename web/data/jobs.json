@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-23T18:16:04.034827+00:00",
+ "updated": "2026-12-24T06:49:53.097977+00:00",
  "jobs": [
+  {
+   "id": "linkedin:4504652590",
+   "title": "Senior Medical Sales Representative",
+   "snippet": "AIDO HEALTH Indonesia · Kota Tangerang Selatan (Hybrid) Easy Apply",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4504652590/",
+   "score": 57,
+   "category": "sedang",
+   "matched": [
+    "sales representative"
+   ],
+   "found_at": "2026-12-24T06:49:53.097977+00:00",
+   "posted_at": "2026-12-24T02:23:07+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-24"
+  },
+  {
+   "id": "linkedin:4505193154",
+   "title": "Student Advisor",
+   "snippet": "Ruangguru for Business · Pekanbaru View jobs New jobs from your other alerts medical sales representative jobs in Indonesia",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4505193154/",
+   "score": 52,
+   "category": "sedang",
+   "matched": [
+    "sales representative",
+    "pekanbaru"
+   ],
+   "found_at": "2026-12-24T06:49:53.097977+00:00",
+   "posted_at": "2026-12-24T02:23:07+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-24"
+  },
   {
    "id": "linkedin:4504437011",
    "title": "Account Sales – Medical Equipment",
@@ -20,9 +55,9 @@
   }
  ],
  "last_slot": {
-  "name": "malam",
-  "label": "13.00-19.00",
-  "date": "2026-12-23",
-  "count": 0
+  "name": "siang",
+  "label": "08.00-13.00",
+  "date": "2026-12-24",
+  "count": 2
  }
 }
