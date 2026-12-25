@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-24T17:57:31.167562+00:00",
+ "updated": "2026-12-25T07:06:10.185800+00:00",
  "jobs": [
+  {
+   "id": "linkedin:4506149448",
+   "title": "Clinical Sales Specialist SportMed (Orthopaedic - Bali)",
+   "snippet": "Transmedic Group · Bali, Indonesia (On-site) Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4506149448/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2026-12-25T07:06:10.185800+00:00",
+   "posted_at": "2026-12-25T02:23:08+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-25"
+  },
+  {
+   "id": "linkedin:4506146518",
+   "title": "Clinical Sales Specialist SportMed - Orthopaedic (Makassar)",
+   "snippet": "Transmedic Group · Ujung Pandang (On-site) Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4506146518/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2026-12-25T07:06:10.185800+00:00",
+   "posted_at": "2026-12-25T02:23:08+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-25"
+  },
+  {
+   "id": "linkedin:4497600025",
+   "title": "Sales Exclusive",
+   "snippet": "PT Anugerah Pharmindo Lestari · Pontianak Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4497600025/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2026-12-25T07:06:10.185800+00:00",
+   "posted_at": "2026-12-25T02:23:08+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-25"
+  },
+  {
+   "id": "linkedin:4504968746",
+   "title": "Technical Sales (Jawa Tengah)",
+   "snippet": "PT GeneCraft Labs · Yogyakarta, Indonesia (On-site) Actively recruiting Easy Apply View jobs Manage alerts",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4504968746/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2026-12-25T07:06:10.185800+00:00",
+   "posted_at": "2026-12-25T02:23:08+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-25"
+  },
   {
    "id": "linkedin:4504652590",
    "title": "Senior Medical Sales Representative",
@@ -55,9 +123,9 @@
   }
  ],
  "last_slot": {
-  "name": "malam",
-  "label": "13.00-19.00",
-  "date": "2026-12-24",
-  "count": 0
+  "name": "siang",
+  "label": "08.00-13.00",
+  "date": "2026-12-25",
+  "count": 4
  }
 }
