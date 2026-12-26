@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-25T17:57:42.267199+00:00",
+ "updated": "2026-12-26T06:47:20.829519+00:00",
  "jobs": [
+  {
+   "id": "linkedin:4504998131",
+   "title": "Professional Sales Representative",
+   "snippet": "PT Anugerah Pharmindo Lestari · Batam Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4504998131/",
+   "score": 57,
+   "category": "sedang",
+   "matched": [
+    "sales representative"
+   ],
+   "found_at": "2026-12-26T06:47:20.829519+00:00",
+   "posted_at": "2026-12-26T02:23:08+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-26"
+  },
+  {
+   "id": "linkedin:4506190550",
+   "title": "Sales of Scientific Laboratory Instrument",
+   "snippet": "PT. Alphasains Dinamika · Pasar Rebo (On-site) View jobs New jobs from your other alerts account officer",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4506190550/",
+   "score": 38,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2026-12-26T06:47:20.829519+00:00",
+   "posted_at": "2026-12-26T02:23:08+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-26"
+  },
+  {
+   "id": "linkedin:4504999865",
+   "title": "Sales Promotion Representative",
+   "snippet": "PT Anugerah Pharmindo Lestari · Central Aceh Regency Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4504999865/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2026-12-26T06:47:20.829519+00:00",
+   "posted_at": "2026-12-26T02:23:08+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-26"
+  },
   {
    "id": "linkedin:4506149448",
    "title": "Clinical Sales Specialist SportMed (Orthopaedic - Bali)",
@@ -123,9 +174,9 @@
   }
  ],
  "last_slot": {
-  "name": "malam",
-  "label": "13.00-19.00",
-  "date": "2026-12-25",
-  "count": 0
+  "name": "siang",
+  "label": "08.00-13.00",
+  "date": "2026-12-26",
+  "count": 3
  }
 }
