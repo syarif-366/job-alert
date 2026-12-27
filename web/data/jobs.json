@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-26T16:59:39.312105+00:00",
+ "updated": "2026-12-27T06:40:32.960678+00:00",
  "jobs": [
+  {
+   "id": "linkedin:4453567017",
+   "title": "Area Sales Manager",
+   "snippet": "Mindray · Surabaya Actively recruiting View jobs Manage alerts Stand out and let hirers know when a role they’ve posted is your",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4453567017/",
+   "score": 35,
+   "category": "rendah",
+   "matched": [
+    "area sales"
+   ],
+   "found_at": "2026-12-27T06:40:32.960678+00:00",
+   "posted_at": "2026-12-27T02:23:10+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-27"
+  },
   {
    "id": "linkedin:4504998131",
    "title": "Professional Sales Representative",
@@ -174,9 +191,9 @@
   }
  ],
  "last_slot": {
-  "name": "malam",
-  "label": "13.00-19.00",
-  "date": "2026-12-26",
-  "count": 0
+  "name": "siang",
+  "label": "08.00-13.00",
+  "date": "2026-12-27",
+  "count": 1
  }
 }
