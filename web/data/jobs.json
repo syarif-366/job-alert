@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-27T17:31:51.091740+00:00",
+ "updated": "2026-12-28T07:30:47.527238+00:00",
  "jobs": [
+  {
+   "id": "linkedin:4505514435",
+   "title": "Sales Executive",
+   "snippet": "TÜV Rheinland Medika Indonesia · Jakarta Metropolitan Area (On-site) Easy Apply",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4505514435/",
+   "score": 57,
+   "category": "sedang",
+   "matched": [
+    "sales executive"
+   ],
+   "found_at": "2026-12-28T07:30:47.527238+00:00",
+   "posted_at": "2026-12-28T02:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-28"
+  },
+  {
+   "id": "linkedin:4489559554",
+   "title": "Sales Representative",
+   "snippet": "PT Anugerah Pharmindo Lestari · Greater Bandar Lampung Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4489559554/",
+   "score": 57,
+   "category": "sedang",
+   "matched": [
+    "sales representative"
+   ],
+   "found_at": "2026-12-28T07:30:47.527238+00:00",
+   "posted_at": "2026-12-28T02:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-28"
+  },
+  {
+   "id": "linkedin:4456503389",
+   "title": "Account Executive, Enterprise | ASEAN Deel · Indonesia (Remote)",
+   "snippet": "",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4456503389/",
+   "score": 38,
+   "category": "rendah",
+   "matched": [
+    "account executive"
+   ],
+   "found_at": "2026-12-28T07:30:47.527238+00:00",
+   "posted_at": "2026-12-28T06:23:55+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-28"
+  },
+  {
+   "id": "linkedin:4497416975",
+   "title": "Senior Enterprise Account Executive (Telco) UiPath · Indonesia (Remote)",
+   "snippet": "",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4497416975/",
+   "score": 38,
+   "category": "rendah",
+   "matched": [
+    "account executive"
+   ],
+   "found_at": "2026-12-28T07:30:47.527238+00:00",
+   "posted_at": "2026-12-28T06:23:55+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-28"
+  },
+  {
+   "id": "linkedin:4417704101",
+   "title": "Key Account Management-Sr Associate Partner FICO · Indonesia (Remote)",
+   "snippet": "",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4417704101/",
+   "score": 38,
+   "category": "rendah",
+   "matched": [
+    "key account"
+   ],
+   "found_at": "2026-12-28T07:30:47.527238+00:00",
+   "posted_at": "2026-12-28T06:23:55+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-28"
+  },
+  {
+   "id": "linkedin:4401417802",
+   "title": "KOL Business Development (SEA) BingX · Indonesia (Remote) Easy Apply",
+   "snippet": "View all jobs Get the new LinkedIn desktop app Also available on mobile",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4401417802/",
+   "score": 38,
+   "category": "rendah",
+   "matched": [
+    "business development"
+   ],
+   "found_at": "2026-12-28T07:30:47.527238+00:00",
+   "posted_at": "2026-12-28T06:23:55+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-28"
+  },
   {
    "id": "linkedin:4453567017",
    "title": "Area Sales Manager",
@@ -191,9 +293,9 @@
   }
  ],
  "last_slot": {
-  "name": "malam",
-  "label": "13.00-19.00",
-  "date": "2026-12-27",
-  "count": 0
+  "name": "siang",
+  "label": "08.00-13.00",
+  "date": "2026-12-28",
+  "count": 6
  }
 }
