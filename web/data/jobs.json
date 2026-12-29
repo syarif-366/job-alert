@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-28T21:42:52.117335+00:00",
+ "updated": "2026-12-29T07:44:49.801221+00:00",
  "jobs": [
+  {
+   "id": "linkedin:4502349411",
+   "title": "Senior Medical Sales Representative (Onkologi)",
+   "snippet": "Pharmasolution Asia Limited · Jakarta, Indonesia (Hybrid) Easy Apply",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4502349411/",
+   "score": 57,
+   "category": "sedang",
+   "matched": [
+    "sales representative"
+   ],
+   "found_at": "2026-12-29T07:44:49.801221+00:00",
+   "posted_at": "2026-12-29T02:23:10+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-29"
+  },
+  {
+   "id": "linkedin:4505547763",
+   "title": "Sales Executive",
+   "snippet": "PT Purnama Laboratory · Kecamatan Bekasi Utara (On-site) Easy Apply View jobs Manage alerts Stand out and let hirers know when a r",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4505547763/",
+   "score": 57,
+   "category": "sedang",
+   "matched": [
+    "sales executive"
+   ],
+   "found_at": "2026-12-29T07:44:49.801221+00:00",
+   "posted_at": "2026-12-29T02:23:10+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-29"
+  },
+  {
+   "id": "indeed:7169adacdc3335c1",
+   "title": "Sales Management Trainee [PAID]",
+   "snippet": "PT. Wine Adore Indonesia Badung Rp. 500.000 - Rp. 1.500.000 a month Easily apply Just posted",
+   "source": "Indeed",
+   "url": "https://id.indeed.com/viewjob?jk=7169adacdc3335c1",
+   "score": 38,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2026-12-29T07:44:49.801221+00:00",
+   "posted_at": "2026-12-29T02:43:39+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-29"
+  },
+  {
+   "id": "linkedin:4491831271",
+   "title": "Sales Business Development",
+   "snippet": "PT. Sehat Bersama Dental · Bandung (On-site) Easy Apply",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4491831271/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2026-12-29T07:44:49.801221+00:00",
+   "posted_at": "2026-12-29T02:23:10+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-29"
+  },
+  {
+   "id": "indeed:6523781d6e26ae4d",
+   "title": "Marketing Staff (Management Trainee)",
+   "snippet": "PT. Victory International Futures Yogyakarta Rp. 4.500.000 - Rp. 5.000.000 a month Easily apply Just posted",
+   "source": "Indeed",
+   "url": "https://id.indeed.com/viewjob?jk=6523781d6e26ae4d",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "marketing"
+   ],
+   "found_at": "2026-12-29T07:44:49.801221+00:00",
+   "posted_at": "2026-12-29T02:43:39+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-29"
+  },
   {
    "id": "linkedin:4505514435",
    "title": "Sales Executive",
@@ -293,9 +378,9 @@
   }
  ],
  "last_slot": {
-  "name": "pagi",
-  "label": "19.00-08.00",
+  "name": "siang",
+  "label": "08.00-13.00",
   "date": "2026-12-29",
-  "count": 0
+  "count": 5
  }
 }
