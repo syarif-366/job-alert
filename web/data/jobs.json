@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-29T07:44:49.801221+00:00",
+ "updated": "2026-12-29T19:15:21.602329+00:00",
  "jobs": [
+  {
+   "id": "linkedin:4481107368",
+   "title": "SALES REPRESENTATIVE",
+   "snippet": "JAPFA · Jakarta Metropolitan Area View",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4481107368/",
+   "score": 57,
+   "category": "sedang",
+   "matched": [
+    "sales representative"
+   ],
+   "found_at": "2026-12-29T19:15:21.602329+00:00",
+   "posted_at": "2026-12-29T10:23:08+00:00",
+   "slot": "pagi",
+   "slot_label": "19.00-08.00",
+   "slot_date": "2026-12-30"
+  },
+  {
+   "id": "linkedin:4502506238",
+   "title": "Sales Executive",
+   "snippet": "PT ENDO Indonesia · Kupang (On-site) View",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4502506238/",
+   "score": 57,
+   "category": "sedang",
+   "matched": [
+    "sales executive"
+   ],
+   "found_at": "2026-12-29T19:15:21.602329+00:00",
+   "posted_at": "2026-12-29T10:23:08+00:00",
+   "slot": "pagi",
+   "slot_label": "19.00-08.00",
+   "slot_date": "2026-12-30"
+  },
+  {
+   "id": "linkedin:4463675698",
+   "title": "Marketing Representative Pekanbaru",
+   "snippet": "Sunday · Pekanbaru View",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4463675698/",
+   "score": 50,
+   "category": "sedang",
+   "matched": [
+    "marketing",
+    "pekanbaru"
+   ],
+   "found_at": "2026-12-29T19:15:21.602329+00:00",
+   "posted_at": "2026-12-29T10:23:08+00:00",
+   "slot": "pagi",
+   "slot_label": "19.00-08.00",
+   "slot_date": "2026-12-30"
+  },
   {
    "id": "linkedin:4502349411",
    "title": "Senior Medical Sales Representative (Onkologi)",
@@ -378,9 +430,9 @@
   }
  ],
  "last_slot": {
-  "name": "siang",
-  "label": "08.00-13.00",
-  "date": "2026-12-29",
-  "count": 5
+  "name": "pagi",
+  "label": "19.00-08.00",
+  "date": "2026-12-30",
+  "count": 3
  }
 }
