@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-29T19:15:21.602329+00:00",
+ "updated": "2026-12-30T07:24:19.922752+00:00",
  "jobs": [
+  {
+   "id": "linkedin:4498432034",
+   "title": "Professional Sales Representative",
+   "snippet": "PT Anugerah Pharmindo Lestari · Makassar (On-site) Actively recruiting View jobs New jobs from your other alerts sales executive jobs in Pekanbaru",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4498432034/",
+   "score": 77,
+   "category": "tinggi",
+   "matched": [
+    "sales representative",
+    "pekanbaru"
+   ],
+   "found_at": "2026-12-30T07:24:19.922752+00:00",
+   "posted_at": "2026-12-30T04:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-30"
+  },
+  {
+   "id": "linkedin:4474731126",
+   "title": "Senior Sales Representative, Dermatological Skincare",
+   "snippet": "Galderma · Jakarta Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4474731126/",
+   "score": 57,
+   "category": "sedang",
+   "matched": [
+    "sales representative"
+   ],
+   "found_at": "2026-12-30T07:24:19.922752+00:00",
+   "posted_at": "2026-12-30T04:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-30"
+  },
+  {
+   "id": "linkedin:4505840082",
+   "title": "Account Sales - Medical Equipment (Medan Area)",
+   "snippet": "PT Beyond Medical Indonesia · Kecamatan Medan Area (On-site) Easy Apply",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4505840082/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2026-12-30T07:24:19.922752+00:00",
+   "posted_at": "2026-12-30T04:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-30"
+  },
+  {
+   "id": "linkedin:4507001068",
+   "title": "Sales Specialist / Sales Manager (Indonesia)",
+   "snippet": "WESTINGAREA TECHNOLOGY PTE. LTD. · Indonesia (Remote) Easy Apply",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4507001068/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2026-12-30T07:24:19.922752+00:00",
+   "posted_at": "2026-12-30T04:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-30"
+  },
+  {
+   "id": "linkedin:4505800471",
+   "title": "Sales Exclusive",
+   "snippet": "PT Anugerah Pharmindo Lestari · Surabaya Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4505800471/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2026-12-30T07:24:19.922752+00:00",
+   "posted_at": "2026-12-30T04:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-30"
+  },
   {
    "id": "linkedin:4481107368",
    "title": "SALES REPRESENTATIVE",
@@ -430,9 +516,9 @@
   }
  ],
  "last_slot": {
-  "name": "pagi",
-  "label": "19.00-08.00",
+  "name": "siang",
+  "label": "08.00-13.00",
   "date": "2026-12-30",
-  "count": 3
+  "count": 5
  }
 }
