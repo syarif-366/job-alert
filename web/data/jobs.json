@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-30T18:45:41.876510+00:00",
+ "updated": "2026-12-31T07:28:37.538632+00:00",
  "jobs": [
+  {
+   "id": "linkedin:4498668967",
+   "title": "Area Sales Manager",
+   "snippet": "PT Anugerah Pharmindo Lestari · Jakarta Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4498668967/",
+   "score": 35,
+   "category": "rendah",
+   "matched": [
+    "area sales"
+   ],
+   "found_at": "2026-12-31T07:28:37.538632+00:00",
+   "posted_at": "2026-12-31T02:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-31"
+  },
+  {
+   "id": "linkedin:4498675592",
+   "title": "Sales Exclusive",
+   "snippet": "PT Anugerah Pharmindo Lestari · Jakarta Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4498675592/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2026-12-31T07:28:37.538632+00:00",
+   "posted_at": "2026-12-31T02:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-31"
+  },
+  {
+   "id": "linkedin:4507356121",
+   "title": "Key Account - Jakarta",
+   "snippet": "EssilorLuxottica · Jakarta Metropolitan Area Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4507356121/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "key account"
+   ],
+   "found_at": "2026-12-31T07:28:37.538632+00:00",
+   "posted_at": "2026-12-31T02:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-31"
+  },
+  {
+   "id": "linkedin:4507337948",
+   "title": "Key Account Surabaya",
+   "snippet": "EssilorLuxottica · Surabaya Actively recruiting View jobs Manage alerts Stand out and let hirers know when a role they’ve pos",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4507337948/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "key account"
+   ],
+   "found_at": "2026-12-31T07:28:37.538632+00:00",
+   "posted_at": "2026-12-31T02:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2026-12-31"
+  },
   {
    "id": "linkedin:4498432034",
    "title": "Professional Sales Representative",
@@ -516,9 +584,9 @@
   }
  ],
  "last_slot": {
-  "name": "pagi",
-  "label": "19.00-08.00",
+  "name": "siang",
+  "label": "08.00-13.00",
   "date": "2026-12-31",
-  "count": 0
+  "count": 4
  }
 }
