@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-31T19:05:50.940081+00:00",
+ "updated": "2027-01-01T07:42:40.484616+00:00",
  "jobs": [
+  {
+   "id": "indeed:84845ea0c759f808",
+   "title": "Ice Cream Sales Trainee (ACCM)",
+   "snippet": "The Magnum Ice Cream Company Medan Just posted",
+   "source": "Indeed",
+   "url": "https://id.indeed.com/viewjob?jk=84845ea0c759f808",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2027-01-01T07:42:40.484616+00:00",
+   "posted_at": "2027-01-01T00:31:43+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2027-01-01"
+  },
+  {
+   "id": "linkedin:4500220931",
+   "title": "Key Account Manager - Companion Animal",
+   "snippet": "MSD · Gambir Actively recruiting View jobs Manage alerts Stand out and let hirers know when a role they’ve",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4500220931/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "key account"
+   ],
+   "found_at": "2027-01-01T07:42:40.484616+00:00",
+   "posted_at": "2027-01-01T02:23:06+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2027-01-01"
+  },
   {
    "id": "linkedin:4498668967",
    "title": "Area Sales Manager",
@@ -584,9 +618,9 @@
   }
  ],
  "last_slot": {
-  "name": "pagi",
-  "label": "19.00-08.00",
+  "name": "siang",
+  "label": "08.00-13.00",
   "date": "2027-01-01",
-  "count": 0
+  "count": 2
  }
 }
