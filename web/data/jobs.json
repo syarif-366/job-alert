@@ -1,6 +1,91 @@
 {
- "updated": "2027-01-01T19:05:36.477983+00:00",
+ "updated": "2027-01-02T07:15:58.931087+00:00",
  "jobs": [
+  {
+   "id": "linkedin:4500816160",
+   "title": "Sales Representative",
+   "snippet": "PT Anugerah Pharmindo Lestari · Jakarta Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4500816160/",
+   "score": 57,
+   "category": "sedang",
+   "matched": [
+    "sales representative"
+   ],
+   "found_at": "2027-01-02T07:15:58.931087+00:00",
+   "posted_at": "2027-01-02T02:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2027-01-02"
+  },
+  {
+   "id": "linkedin:4500813296",
+   "title": "Sales Exclusive",
+   "snippet": "PT Anugerah Pharmindo Lestari · Tangerang Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4500813296/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2027-01-02T07:15:58.931087+00:00",
+   "posted_at": "2027-01-02T02:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2027-01-02"
+  },
+  {
+   "id": "linkedin:4500800481",
+   "title": "Sales Exclusive",
+   "snippet": "PT Anugerah Pharmindo Lestari · Denpasar Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4500800481/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2027-01-02T07:15:58.931087+00:00",
+   "posted_at": "2027-01-02T02:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2027-01-02"
+  },
+  {
+   "id": "linkedin:4500699553",
+   "title": "Sales Exclusive",
+   "snippet": "PT Anugerah Pharmindo Lestari · Medan Actively recruiting",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4500699553/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2027-01-02T07:15:58.931087+00:00",
+   "posted_at": "2027-01-02T02:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2027-01-02"
+  },
+  {
+   "id": "linkedin:4500810347",
+   "title": "Sales Exclusive",
+   "snippet": "PT Anugerah Pharmindo Lestari · Semarang Actively recruiting View jobs Manage alerts Stand out and let hirers know when a role the",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4500810347/",
+   "score": 30,
+   "category": "rendah",
+   "matched": [
+    "sales"
+   ],
+   "found_at": "2027-01-02T07:15:58.931087+00:00",
+   "posted_at": "2027-01-02T02:23:09+00:00",
+   "slot": "siang",
+   "slot_label": "08.00-13.00",
+   "slot_date": "2027-01-02"
+  },
   {
    "id": "indeed:84845ea0c759f808",
    "title": "Ice Cream Sales Trainee (ACCM)",
@@ -618,9 +703,9 @@
   }
  ],
  "last_slot": {
-  "name": "pagi",
-  "label": "19.00-08.00",
+  "name": "siang",
+  "label": "08.00-13.00",
   "date": "2027-01-02",
-  "count": 0
+  "count": 5
  }
 }
